@@ -147,18 +147,18 @@ GitHub repo -> Settings -> Secrets and variables -> Actions -> New repository se
 
 The workflow in `.github/workflows/daily-digest.yml` will run the bot every morning.
 
-## Create The Git Repo
+## Git And GitHub
 
-Git was not installed on this computer when this project was created. After installing Git for Windows, run:
+This folder has already been initialized as a local Git repository and committed on the `main` branch.
+
+To check it:
 
 ```powershell
 cd "C:\proiect personal\finance-news-telegram-bot"
-git init
-git add .
-git commit -m "Create finance news Telegram bot"
+git status
 ```
 
-To upload it to GitHub:
+To upload it to GitHub for the first time:
 
 1. Create a new empty repository on <https://github.com/new>
 2. Copy the commands GitHub shows for pushing an existing repository.
