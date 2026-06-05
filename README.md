@@ -115,6 +115,16 @@ If everything is correct, you should receive a Telegram message.
 
 ## Run The FastAPI Backend
 
+Recommended in VS Code:
+
+```powershell
+.\start-server.ps1
+```
+
+Keep that terminal open while you use the app.
+
+Or run Uvicorn directly:
+
 ```powershell
 uvicorn app.main:app --reload
 ```
